@@ -514,5 +514,40 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   ribbon(document.querySelector('.fabrics-grid'),22,-1);
 })();
 </script>
+<style>
+/* подгонка под экран ноутбука (100%) */
+@media (min-width:981px) and (max-height:960px){
+html body #raboty,html body #kak,html body #tkani,html body #uslugi{padding-top:90px;padding-bottom:3vh}
+html body .hero{padding-bottom:3vh}
+html body .hero-photo img{max-height:60vh}
+/* работы */
+html body #raboty .gallery{margin-top:3vh}
+html body #raboty .gallery figure{height:min(400px,60vh)}
+/* как мы шьём */
+html body #kak h2.long{font-size:min(42px,5vh);max-width:44ch}
+html body #kak .stairs{margin-top:1.5vh}
+html body #kak .stairs li:nth-child(1) .riser{height:7vh}
+html body #kak .stairs li:nth-child(2) .riser{height:9vh}
+html body #kak .stairs li:nth-child(3) .riser{height:11vh}
+html body #kak .stairs li:nth-child(4) .riser{height:13vh}
+html body #kak .stairs .riser,html body #kak .stairs .riser *{font-size:min(34px,5vh);line-height:1.1}
+html body #kak .stairs .cap{padding:.7vh 12px;font-size:14px;min-height:calc(2.6em + 1.4vh)}
+html body #kak .steps{margin-top:2vh}
+html body #kak .steps>div *{font-size:clamp(12px,2vh,15px);line-height:1.4}
+html body #kak .iron{margin-top:1vh}
+html body #kak .iron img{width:88px}
+/* ткани */
+html body #tkani .fabrics-grid{margin-top:1vh;padding-top:12px;padding-bottom:8px}
+html body #tkani .fabrics-grid figure{flex:0 0 auto;width:min(160px,20vh)}
+html body #tkani .head p{margin-top:1vh}
+html body #tkani .threads{margin-top:2vh}
+html body #tkani .threads img{height:24vh}
+/* услуги */
+html body #uslugi .price-tags{margin-top:3vh}
+html body #uslugi .ptag .price{margin-top:1.5vh;padding-top:1.2vh}
+html body #uslugi .perks{margin-top:2vh}
+html body #uslugi .ask{margin-top:2vh;padding-top:2vh;padding-bottom:2vh}
+}
+</style>
 </body>
 </html>
